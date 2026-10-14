@@ -4,22 +4,18 @@ Personal development standards and guidelines shared across my repositories.
 ### Contents
 
 #### [Repository Standards →](https://github.com/mindcloud92/mindcloud92/wiki/Repository-Standards)
-
-Repository naming, descriptions and topics.
+Repository naming, descriptions, and topics.
 
 
 #### [Git Conventions →](https://github.com/mindcloud92/mindcloud92/wiki/Git-Conventions)
-
-Branch naming, commit messages and merge strategies.
+Branch naming, commit messages, and merge strategies.
 
 
 #### [Coding Conventions →](https://github.com/mindcloud92/mindcloud92/wiki/Coding-Conventions)
-
-Naming, formatting and code style.
+Naming, formatting, and code style.
 
 
 #### [Code Review Guidelines →](https://github.com/mindcloud92/mindcloud92/wiki/Code-Review-Guidelines)
-
 Review principles, priorities, and feedback practices.
 
 
