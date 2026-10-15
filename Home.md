@@ -13,10 +13,6 @@ Personal development standards and guidelines shared across my repositories.
 <br/>Naming, formatting, and code style.
 
 
-**[Code Review Guidelines →](https://github.com/mindcloud92/mindcloud92/wiki/Code-Review-Guidelines)**
-<br/>Review principles, priorities, and feedback practices.
-
-
 
 <br/>
 
