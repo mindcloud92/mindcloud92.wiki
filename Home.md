@@ -1,4 +1,5 @@
-Personal development standards and guidelines shared across my repositories.
+일관된 개발 환경을 위한 표준 및 가이드라인
+
 <br/>
 <br/>
 ### Contents
