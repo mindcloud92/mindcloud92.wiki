@@ -14,7 +14,7 @@ GitHub 기능별 명명 규칙 준수<br/>
 
 *e.g. `static-search`*
 
-#### Code Recipe
+#### Code Recipes
 다루는 기술과 구현 범위가 명확하게 드러나는 이름 사용
 * 접미사: `-recipes`
 
